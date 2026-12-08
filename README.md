@@ -1,7 +1,13 @@
 # Striker's Hour
 
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/pian86/soccer-game-20261207/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/pian86/soccer-game-20261207/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
 A complete 5-a-side soccer game that plays offline in a desktop browser from its own
 static files. Ember (red) vs Azure (blue), two minutes on the clock, under the floodlights.
+
+Entry for the [make.fun](https://make.fun/bounty/best-soccer-game-20261207-1600) bounty "Make the best soccer game" ($100 pool, 50 places paid).
 
 ## How to play
 
